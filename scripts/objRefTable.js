@@ -1,0 +1,72 @@
+const C3 = self.C3;
+self.C3_GetObjectRefTable = function () {
+	return [
+		C3.Plugins.Sprite,
+		C3.Behaviors.solid,
+		C3.Behaviors.jumpthru,
+		C3.Plugins.Keyboard,
+		C3.Behaviors.Platform,
+		C3.Behaviors.scrollto,
+		C3.Plugins.TextBox,
+		C3.Plugins.Text,
+		C3.Plugins.Browser,
+		C3.Plugins.Keyboard.Cnds.OnKey,
+		C3.Plugins.Sprite.Acts.SetMirrored,
+		C3.Plugins.Sprite.Cnds.OnCollision,
+		C3.Plugins.Text.Acts.SetVisible,
+		C3.Plugins.Sprite.Acts.SetVisible,
+		C3.Plugins.System.Acts.Wait,
+		C3.Plugins.Browser.Acts.Close
+	];
+};
+self.C3_JsPropNameTable = [
+	{Твёрдый: 0},
+	{камень: 0},
+	{бревно: 0},
+	{листва: 0},
+	{Спрайт9: 0},
+	{СквознаяПлатформа: 0},
+	{земля: 0},
+	{Клавиатура: 0},
+	{стрелка: 0},
+	{порталл: 0},
+	{обсидиан: 0},
+	{сердце: 0},
+	{блок: 0},
+	{камень2: 0},
+	{доски: 0},
+	{Платформер: 0},
+	{СледитьЗа: 0},
+	{стив: 0},
+	{лололошка: 0},
+	{алмаз: 0},
+	{булыжник: 0},
+	{ВводТекста: 0},
+	{ВводТекста2: 0},
+	{Текст: 0},
+	{Браузер: 0}
+];
+
+self.InstanceType = {
+	камень: class extends self.ISpriteInstance {},
+	бревно: class extends self.ISpriteInstance {},
+	листва: class extends self.ISpriteInstance {},
+	Спрайт9: class extends self.ISpriteInstance {},
+	земля: class extends self.ISpriteInstance {},
+	Клавиатура: class extends self.IInstance {},
+	стрелка: class extends self.ISpriteInstance {},
+	порталл: class extends self.ISpriteInstance {},
+	обсидиан: class extends self.ISpriteInstance {},
+	сердце: class extends self.ISpriteInstance {},
+	блок: class extends self.ISpriteInstance {},
+	камень2: class extends self.ISpriteInstance {},
+	доски: class extends self.ISpriteInstance {},
+	стив: class extends self.ISpriteInstance {},
+	лололошка: class extends self.ISpriteInstance {},
+	алмаз: class extends self.ISpriteInstance {},
+	булыжник: class extends self.ISpriteInstance {},
+	ВводТекста: class extends self.ITextInputInstance {},
+	ВводТекста2: class extends self.ITextInputInstance {},
+	Текст: class extends self.ITextInstance {},
+	Браузер: class extends self.IInstance {}
+}
